@@ -1,0 +1,38 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --pine: #31748f;
+  --text: #e0def4;
+}
+
+.contain-volume {
+  background-color: transparent;
+  padding: 5px 0;
+  border-radius: 12px;
+  min-height: 32px;
+  min-width: 32px;
+}
+
+.icon-volume {
+  font-size: 16px;
+  color: var(--pine);
+  margin: 0px;
+  padding: 6px 0;
+  border-radius: 12px;
+
+  :hover {
+    background-color: var(--surface);
+    border-radius: 12px;
+  }
+
+  :active {
+    font-size: 18px;
+    background-color: var(--overlay);
+  }
+}
+
+.percent-volume {
+  font-size: 10px;
+  color: var(--text);
+}

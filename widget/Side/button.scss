@@ -1,0 +1,30 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+  --highlight-hight: #524f67;
+  --highlight-low: #21202e;
+}
+
+.side-button {
+  padding: 0;
+  margin: 0;
+  color: var(--text);
+  font-size: 22px;
+
+  :hover {
+    background-color: var(--surface);
+    border-radius: 12px;
+    color: var(--gold);
+  }
+
+  :active {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,26 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --fome: #9ccfd8;
+}
+
+.storage-button {
+  padding: 0;
+  margin: 0;
+  min-width: 32px;
+  min-height: 32px;
+  border-radius: 12px;
+
+  :hover {
+    background-color: var(--surface);
+  }
+
+  :active {
+    font-size: 18px;
+  }
+}
+
+.icon-storage {
+  font-size: 16px;
+  color: var(--fome);
+}

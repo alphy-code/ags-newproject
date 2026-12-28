@@ -1,0 +1,87 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+}
+
+.power-box {
+  min-height: 32px;
+  min-width: 32px;
+  background-color: transparent;
+  border-radius: 12px;
+}
+
+.power-button {
+  margin: 0;
+  padding: 0;
+  color: red;
+  background-color: transparent;
+  font-size: 22px;
+  min-height: 30px;
+  min-width: 30px;
+
+  :hover {
+    background-color: var(--surface);
+    border-radius: 12px;
+  }
+
+  :active {
+    font-size: 24px;
+  }
+}
+
+.reboot-button {
+  margin: 0;
+  padding: 0;
+  color: green;
+  background-color: transparent;
+  font-size: 22px;
+  min-height: 32px;
+  min-width: 32px;
+
+  :hover {
+    background-color: var(--surface);
+    border-radius: 12px;
+  }
+
+  :active {
+    font-size: 24px;
+  }
+}
+
+.hibernate-button {
+  margin: 0;
+  padding: 0;
+  color: lightblue;
+  background-color: transparent;
+  font-size: 22px;
+  min-height: 32px;
+  min-width: 32px;
+
+  :hover {
+    background-color: var(--surface);
+    border-radius: 12px;
+  }
+
+  :active {
+    font-size: 24px;
+  }
+}
+
+.sleep-button {
+  margin: 0;
+  padding: 0;
+  color: yellow;
+  background-color: transparent;
+  font-size: 22px;
+  min-height: 32px;
+  min-width: 32px;
+
+  :hover {
+    background-color: var(--surface);
+    border-radius: 12px;
+  }
+
+  :active {
+    font-size: 24px;
+  }
+}

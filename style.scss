@@ -1,0 +1,77 @@
+@use "./widget/Power/power.scss";
+@use "./widget/Volume/volume.scss";
+@use "./widget/Volume/volumes.scss";
+@use "./widget/Power/confirmation.scss";
+@use "./widget/Network/network.scss";
+@use "./widget/Network/netInfo.scss";
+@use "./widget/Storage/storage.scss";
+@use "./widget/Storage/storageInfo.scss";
+@use "./widget/Clock/clock.scss";
+@use "./widget/Clock/calender.scss";
+@use "./widget/Workspace/workspace.scss";
+@use "./widget/Side/button.scss";
+@use "./widget/Side/sideWindow.scss";
+@use "./widget/Side/sideContent/status.scss";
+
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+  --highlight-hight: #524f67;
+  --highlight-low: #21202e;
+}
+
+
+.window-bar {
+  height: 0;
+  width: 0;
+  background-color: transparent;
+  padding: 0px;
+  margin: 0px;
+}
+
+.box-bar {
+  background-color: var(--base);
+  min-width: 30px;
+  margin: 6px 0px 6px 3px;
+  border-radius: 12px;
+  border-right: 2px solid var(--pine);
+}
+
+.start-box {
+  margin: 0;
+  padding: 0;
+  min-height: 32px;
+  min-width: 32px;
+}
+
+.center-box {
+  margin: 0;
+  padding: 0;
+  min-height: 32px;
+  min-width: 32px;
+
+}
+
+.end-box {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+  min-height: 32px;
+  min-width: 32px;
+}
+
+
+.left-side {
+  min-width: 300px;
+  margin: 6px 0px 6px 3px;
+  border-radius: 12px;
+  border: 2px solid var(--overlay);
+  background-color: var(--base);
+}

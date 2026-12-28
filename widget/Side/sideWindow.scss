@@ -1,0 +1,49 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+  --highlight-hight: #524f67;
+  --highlight-low: #21202e;
+}
+
+.chooser {
+  min-width: 42px;
+  min-height: 880px;
+  background-color: var(--base);
+  margin-bottom: 10px;
+  margin-right: 5px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 2px solid var(--overlay);
+}
+
+.side-window {
+  min-width: 300px;
+  min-height: 880px;
+  background-color: var(--base);
+  margin-bottom: 10px;
+  margin-right: 5px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 2px solid var(--overlay);
+}
+
+.chooser-button {
+  margin: 0;
+  padding: 0;
+  min-height: 42px;
+  min-width: 42px;
+  color: var(--text);
+}
+
+
+.side-content {
+  min-height: 800px;
+  background-color: transparent;
+}

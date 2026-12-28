@@ -1,0 +1,50 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --text: #e0def4;
+  --pine: #31748f;
+  --rose: #ebbcba;
+  --fome: #9ccfd8;
+  --love: #eb6f92;
+  --iris: #c4a7e7;
+}
+
+.window-volumes {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.box-volumes {
+  min-height: 100px;
+  min-width: 360px;
+  background-color: var(--base);
+  border: 2px solid var(--overlay);
+  border-radius: 12px;
+}
+
+.label {
+  color: var(--text);
+}
+
+.slider {
+  slider {
+    background-color: var(--love);
+    min-width: 16px;
+    min-height: 16px;
+    padding: 0;
+    margin: 0;
+  }
+
+  trough {
+    background-color: var(--overlay);
+    min-height: 8px;
+    min-width: 8px;
+    padding: 0;
+    margin: 0;
+  }
+
+  trough highlight {
+    background-color: var(--iris);
+  }
+}

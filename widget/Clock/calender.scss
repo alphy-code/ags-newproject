@@ -1,0 +1,31 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+  --highlight-hight: #524f67;
+}
+
+.calender-container {
+  min-width: 250px;
+  min-height: 250px;
+  background-color: var(--base);
+  border: solid 2px var(--surface);
+  border-radius: 12px;
+}
+
+.calender {
+  background-color: var(--base);
+  color: var(--iris);
+  border-radius: 12px;
+}
+
+.calender :selected {
+  color: var(--pine);
+  background-color: var(--iris);
+}

@@ -1,0 +1,37 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+  --highlight-hight: #524f67;
+  --highlight-low: #21202e;
+}
+
+.item-workspace {
+  min-width: 32px;
+  min-height: 32px;
+  background-color: transparent;
+}
+
+.active {
+  background-color: var(--pine);
+  color: var(--gold);
+  min-width: 32px;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.inactive {
+  background-color: var(--surface);
+}
+
+.label-workspace {
+  font-size: 14px;
+  padding-left: 12px;
+  margin: 0;
+}

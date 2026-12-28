@@ -1,0 +1,68 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+  --highlight-hight: #524f67;
+  --highlight-low: #21202e;
+}
+
+.side-status-container {
+  background-color: transparent;
+  min-width: 300px;
+}
+
+.linux {
+  background-color: transparent;
+  border-top: solid 1px var(--overlay);
+  border-bottom: solid 1px var(--overlay);
+  border-radius: 12px;
+  min-width: 300px;
+  min-height: 170px;
+}
+
+.logo {
+  font-size: 128px;
+  color: var(--foam);
+}
+
+.title {
+  font-size: 38px;
+  font-family: Ohmanly;
+  color: var(--foam);
+}
+
+.quote {
+  font-size: 16px;
+  font-family: 'Ice Cream';
+  color: var(--foam);
+}
+
+.profil {
+  background-color: transparent;
+  border-top: solid 1px var(--overlay);
+  border-bottom: solid 1px var(--overlay);
+  border-radius: 12px;
+  min-width: 300px;
+
+  label {
+    color: var(--foam);
+    font-size: 16px;
+  }
+}
+
+.info {}
+
+.hardware-display {
+  background-color: transparent;
+  border-top: solid 1px var(--overlay);
+  border-bottom: solid 1px var(--overlay);
+  border-radius: 12px;
+  min-width: 300px;
+  min-height: 280px;
+}

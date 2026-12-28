@@ -1,0 +1,55 @@
+:root {
+  --base: #191724;
+  --surface: #1f1d2e;
+  --overlay: #26233a;
+  --iris: #c4a7e7;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --pine: #31748f;
+  --foam: #9ccfd8;
+  --text: #e0def4;
+}
+
+window {
+  background-color: transparent;
+}
+
+.netinfo-container {
+  background-color: var(--base);
+  border-radius: 12px;
+  border: solid 2px var(--surface);
+}
+
+.netinfo-id {
+  color: var(--gold);
+}
+
+.connectivity {
+  border-radius: 6px;
+}
+
+.traffic-box {
+  background-color: transparent;
+  border-radius: 12px;
+  border-right: solid 2px var(--surface);
+}
+
+.download {
+  color: var(--iris);
+}
+
+.upload {
+  color: var(--iris);
+}
+
+.speed {
+  color: var(--rose);
+}
+
+.state {
+  color: var(--pine);
+}
+
+.ping {
+  color: var(--foam);
+}
