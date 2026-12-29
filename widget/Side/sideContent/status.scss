@@ -56,7 +56,13 @@
   }
 }
 
-.info {}
+.var {
+  font-family: 'Ohmanly';
+}
+
+.val {
+  font-family: 'Ohmanly';
+}
 
 .hardware-display {
   background-color: transparent;
@@ -64,5 +70,49 @@
   border-bottom: solid 1px var(--overlay);
   border-radius: 12px;
   min-width: 300px;
-  min-height: 280px;
+}
+
+.scaler {
+
+  slider {
+    background-color: transparent;
+  }
+
+  trough {
+    min-height: 8px;
+    background-color: var(--overlay);
+  }
+}
+
+.cpu-scale {
+  highlight {
+    background-color: var(--pine);
+  }
+}
+
+.memory-scale {
+  highlight {
+    background-color: var(--iris);
+  }
+}
+
+.storage-scale {
+  highlight {
+    background-color: var(--gold);
+  }
+}
+
+.hardware-title {
+  color: var(--foam);
+  font-family: Ohmanly;
+}
+
+.hardware-info {
+  color: var(--foam);
+  font-family: Ohmanly;
+}
+
+.percentage {
+  font-family: Ohmanly;
+  color: var(--foam);
 }
